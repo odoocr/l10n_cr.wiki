@@ -2,8 +2,8 @@
 Aqui se asume que ya se tiene experiencia en Odoo o almenos conoce las funcionalidades básicas de Odoo.
 
 1. Configurar la compañía con toda la información para no tener problemas con Hacienda.
->  * Debe subir el p12 del ambiente correspondiente tener a la mano: usuario, contraseña y pin del mismo.
->  * Crear la secuencia para cada tipo de "Mensaje Receptor" configurándolos como un consecutivo de 10 digitos sin prefijo ni sufijo
+    * Debe subir el p12 del ambiente correspondiente tener a la mano: usuario, contraseña y pin del mismo.
+    * Crear la secuencia para cada tipo de "Mensaje Receptor" configurándolos como un consecutivo de 10 digitos sin prefijo ni sufijo
 
 2. Revisar que los impuestos son los que necesita y le funcionan para su operación.
 
@@ -13,7 +13,7 @@ Aqui se asume que ya se tiene experiencia en Odoo o almenos conoce las funcional
     * Habilitar la secuencia para Notas Crédito y configurarla de la misma forma
     * Habilitar la secuencia para Facturas de Exportación si las necesita y configurar la secuencia de la misma forma
 3.2 Diario de compras
-  * Habilitar y configurar la secuencia de facturas de compras (utilizada para los de régimen simplificado)
+    * Habilitar y configurar la secuencia de facturas de compras (utilizada para los de régimen simplificado)
 
 4. Configurar el servidor de envío de correo.
 
@@ -24,6 +24,6 @@ Aqui se asume que ya se tiene experiencia en Odoo o almenos conoce las funcional
 7. Crear los productos indicando su unidad de medida.
 
 8. Registrar los proveedores
-  * Crearle las configuraciones de importación de cada proveedor.
+    * Crearle las configuraciones de importación de cada proveedor.
 
 9. Registrar clientes.
