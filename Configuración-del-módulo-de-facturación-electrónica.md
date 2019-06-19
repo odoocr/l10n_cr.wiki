@@ -4,7 +4,6 @@ Aqui se asume que ya se tiene experiencia en Odoo o almenos conoce las funcional
 1. Configurar la compañía con toda la información para no tener problemas con Hacienda.
   * Debe subir el p12 del ambiente correspondiente tener a la mano: usuario, contraseña y pin del mismo.
   * Crear la secuencia para cada tipo de "Mensaje Receptor" configurándolos como un consecutivo de 10 digitos sin prefijo ni sufijo
-  * 
 
 2. Revisar que los impuestos son los que necesita y le funcionan para su operación.
 
