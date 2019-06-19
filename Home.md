@@ -29,7 +29,7 @@
 	- pip3 install suds-py3 PyPDF2 passlib werkzeug python-dateutil PyYAML psycopg2 psutil image jinja2 reportlab html2text num2words paramiko phonenumbers vatnumber Can not import xlsxwriter jsonschema
 	- modifica el odoo.conf de acuerdo a su ambiente 
 	- agregar todos los repos al addons_path: 
-	   addons_path = ./addons,./odoo/addons,../l10n_cr,../account-invoicing,../account-financial-tools,../bank-payment,../community-data-files,../contract,../currency,../edi,../partner-contact,../queue,../sale-workflow,../server-tools,../server-ux
+	   addons_path = ./addons,./odoo/addons,../l10n_cr,../account-invoicing,../account-financial-tools,../bank-payment,../community-data-files,../currency,../edi,../partner-contact,../queue,../sale-workflow,../server-tools,../server-ux
 
 - Correr Odoo, ubicándose en la carpeta de Odoo:
 	- python odoo-bin --config=odoo.conf
