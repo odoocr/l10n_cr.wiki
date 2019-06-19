@@ -1,0 +1,50 @@
+# Instalación para desarrollo
+
+- Instalar Postgresql
+- Instalar pgadmin
+- crear usuario odoo/odoopwd en pgadmin como superuser
+- Instalar python 3.6 (64 bits)
+- Instalar node.js
+- npm install -g less
+- instalar git desde https://git-scm.com/download/win (para agregar git a la linea de comandos)
+- Crear una carpeta, donde vamos a clonar todos estos repositorios (el branch 12.0)
+    - https://github.com/odoo/odoo.git
+    - https://github.com/OCA/account-financial-tools.git
+    - https://github.com/OCA/account-invoicing.git
+    - https://github.com/OCA/contract.git
+    - https://github.com/OCA/currency.git
+    - https://github.com/OCA/edi.git
+    - https://github.com/OCA/hr.git
+    - https://github.com/odoocr/l10n_cr.git
+    - https://github.com/OCA/partner-contact.git
+    - https://github.com/OCA/queue.git
+    - https://github.com/OCA/sale-workflow.git
+    - https://github.com/OCA/server-tools.git
+    - https://github.com/OCA/server-ux.git
+
+- Bajar e instalar https://wkhtmltopdf.org/downloads.html 
+
+- Ir a la carpeta de Odoo y ejecutar en una terminal:  
+	- pip3 install -r requirements.txt
+	- pip3 install suds-py3 PyPDF2 passlib werkzeug python-dateutil PyYAML psycopg2 psutil image jinja2 reportlab html2text num2words paramiko phonenumbers vatnumber Can not import xlsxwriter jsonschema
+	- modifica el odoo.conf de acuerdo a su ambiente 
+	- agregar todos los repos al addons_path: 
+	   addons_path = ./addons,./odoo/addons,../l10n_cr,../account-invoicing,../account-financial-tools,../bank-payment,../community-data-files,../contract,../currency,../edi,../partner-contact,../queue,../sale-workflow,../server-tools,../server-ux
+
+- Correr Odoo, ubicándose en la carpeta de Odoo:
+	- python odoo-bin --config=odoo.conf
+
+- Abre el browser instala contabilidad.
+	
+- Instala el módulo de facturación electrónica
+	
+**Odoo 12**
+- pip3 install libsass==0.12.3 
+
+**Solo para Windows**
+- pip3 install pypiwin32 
+- Agregar a la variable de ambiente PATH: "C:\Program Files\wkhtmltopdf\bin"
+
+**Opcional**
+- install chrome extension https://chrome.google.com/webstore/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi?hl=en-US
+
