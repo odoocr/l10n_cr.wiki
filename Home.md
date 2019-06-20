@@ -41,7 +41,7 @@
 **Odoo 12**
 - pip3 install libsass==0.12.3 
 
-**Solo para Windows**
+**Si está instalando en Windows, debe hacer esto:**
 - pip3 install pypiwin32 
 - Agregar a la variable de ambiente PATH: "C:\Program Files\wkhtmltopdf\bin"
 
