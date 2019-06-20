@@ -1,5 +1,5 @@
 # Configuración del módulo de facturación
-Aqui se asume que ya se tiene experiencia en Odoo o almenos conoce las funcionalidades básicas de Odoo.
+Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funcionalidades básicas de Odoo.
 
 1. Configurar la compañía con toda la información para no tener problemas con Hacienda.
     * Debe subir el p12 del ambiente correspondiente tener a la mano: usuario, contraseña y pin del mismo.
