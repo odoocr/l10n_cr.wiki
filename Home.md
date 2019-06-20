@@ -38,7 +38,7 @@
 	
 - Instala el módulo de facturación electrónica
 	
-**Odoo 12**
+**Esto se hace solo para Odoo 12**
 - pip3 install libsass==0.12.3 
 
 **Si está instalando en Windows, debe hacer esto:**
