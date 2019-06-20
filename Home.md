@@ -8,19 +8,19 @@
 - npm install -g less
 - instalar git desde https://git-scm.com/download/win (para agregar git a la linea de comandos)
 - Crear una carpeta, donde vamos a clonar todos estos repositorios (el branch 12.0)
-    - https://github.com/odoo/odoo.git
-    - https://github.com/OCA/account-financial-tools.git
-    - https://github.com/OCA/account-invoicing.git
-    - https://github.com/OCA/contract.git
-    - https://github.com/OCA/currency.git
-    - https://github.com/OCA/edi.git
-    - https://github.com/OCA/hr.git
-    - https://github.com/odoocr/l10n_cr.git
-    - https://github.com/OCA/partner-contact.git
-    - https://github.com/OCA/queue.git
-    - https://github.com/OCA/sale-workflow.git
-    - https://github.com/OCA/server-tools.git
-    - https://github.com/OCA/server-ux.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/odoo/odoo.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/account-financial-tools.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/account-invoicing.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/contract.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/currency.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/edi.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/hr.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/odoocr/l10n_cr.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/partner-contact.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/queue.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/sale-workflow.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/server-tools.git
+    - git clone --branch 12.0 --depth 1 --single-branch https://github.com/OCA/server-ux.git
 
 - Bajar e instalar https://wkhtmltopdf.org/downloads.html 
 
