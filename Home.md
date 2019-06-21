@@ -31,10 +31,8 @@
 
 - Correr Odoo, ubicándose en la carpeta de Odoo:
 	- python odoo-bin --config=odoo.conf
-
-- Abre el browser instala contabilidad.
 	
-- Instala el módulo de facturación electrónica
+- Instala el módulo de facturación electrónica. Con esto va a instalar todas las dependencias que el módulo necesita.
 	
 **Esto se hace solo para Odoo 12**
 - pip3 install libsass==0.12.3 
