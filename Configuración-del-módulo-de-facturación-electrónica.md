@@ -21,9 +21,11 @@ Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funciona
 
 6. Revisar la plantilla del correo que se envía.
 
-7. Crear los productos indicando su unidad de medida. Debe habilitar las unidades de medida en la configuración de facturación.
+7. Habilitar las unidades de medida en la configuración de facturación.
 
-8. Registrar los proveedores
+8. Crear los productos indicando su unidad de medida. 
+
+9. Registrar los proveedores
     * Crearle las configuraciones de importación de cada proveedor.
 
-9. Registrar clientes.
+10. Registrar clientes.
