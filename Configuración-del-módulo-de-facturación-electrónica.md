@@ -23,19 +23,19 @@ Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funciona
 5.1 Configurar "Plazos de pago" y "métodos de pago"
 5.2 Crear "Cliente de Contado" (TE)
 
-6. Crear productos
-6.1 Indicar el tipo de producto correcto
-6.2 Indicar la unidad de medida correcta
-6.3 Indicar el impuesto respectivo de compra y de venta (IVA)
-6.4 Indicar las cuentas contables de ingresos y gastos
+6. Crear productos  
+6.1 Indicar el tipo de producto correcto  
+6.2 Indicar la unidad de medida correcta  
+6.3 Indicar el impuesto respectivo de compra y de venta (IVA)  
+6.4 Indicar las cuentas contables de ingresos y gastos  
 
-7. Exoneraciones
-7.1 Indicar en el cliente que es exonerado y rellenar la información correspondiente en la pestaña de exoneración.
-7.2 Las exoneraciones se crean como un impuesto, marcando la casilla que indica que es exoneración. Eso habilita una pestaña donde se ingresan los datos respectivos de la misma.
-7.3 Manualmente: debe eliminar el impuesto en la línea del producto y poner el impuesto de exoneración
-7.4 Automáticamente: 
-7.4.1 Crear la "Posición Fiscal", asignarla al cliente.
+7. Exoneraciones  
+7.1 Indicar en el cliente que es exonerado y rellenar la información correspondiente en la pestaña de exoneración.  
+7.2 Las exoneraciones se crean como un impuesto, marcando la casilla que indica que es exoneración. Eso habilita una pestaña donde se ingresan los datos respectivos de la misma.  
+7.3 Manualmente: debe eliminar el impuesto en la línea del producto y poner el impuesto de exoneración  
+7.4 Automáticamente:  
+7.4.1 Crear la "Posición Fiscal", asignarla al cliente.  
 
-8. Registrar los proveedores
-    Continuará....
+8. Registrar los proveedores  
+    Continuará....  
 
