@@ -19,9 +19,9 @@ Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funciona
 4.1 Diario de ventas  
     * Configurar en la pestaña de "Facturación electrónica" cada secuencia requerida.  
 
-5. Crear clientes
-5.1 Configurar "Plazos de pago" y "métodos de pago"
-5.2 Crear "Cliente de Contado" (TE)
+5. Crear clientes  
+5.1 Configurar "Plazos de pago" y "métodos de pago"  
+5.2 Crear "Cliente de Contado" (TE)  
 
 6. Crear productos  
 6.1 Indicar el tipo de producto correcto  
