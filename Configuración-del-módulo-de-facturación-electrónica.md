@@ -1,26 +1,27 @@
-# Configuración del módulo de facturación
-Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funcionalidades básicas de Odoo.
+# Configuración del módulo de facturación  
+Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funcionalidades básicas de Odoo.  
 
-1. Configurar la compañía con toda la información para no tener problemas con Hacienda.
-    * Debe subir el p12 del ambiente correspondiente, tener a la mano: usuario, contraseña y pin del mismo.
-    * Crear la secuencia para cada tipo de "Mensaje Receptor" configurándolos como un consecutivo de 10 digitos sin prefijo ni sufijo y las secuencias para las "facturas electrónicas de compras".
+1. Configurar la compañía con toda la información para no tener problemas con Hacienda.  
+    * Debe subir el p12 del ambiente correspondiente, tener a la mano: usuario, contraseña y pin del mismo.  
+    * Crear la secuencia para cada tipo de "Mensaje Receptor" configurándolos como un consecutivo de 10 digitos sin prefijo ni sufijo y las secuencias para las "facturas electrónicas de compras".  
 
 2. Configurar el servidor de envío de correo.
 
-3. Configurar en facturación:
-3.1 Configurar los impuestos por defecto en IVA
-3.2 Habilitar multidivisas
-3.3 Habilitar las Unidades de Medida
-3.4 Seleccionar la cuenta por defecto para asignar al momento de cargar un XML de factura de proveedor manualmente e indicar si quiere cargar las líneas de la factura o no.
-3.5 Configurar los plazo de pago indicándole a cada uno la condición de venta
-3.6 Configuramos las cuentas a cada impuesto de acuerdo a la reglamentación del IVA.
-
-4. Configurar los diarios y secuencias
-4.1 Diario de ventas
-    * Configurar en la pestaña de "Facturación electrónica" cada secuencia requerida.
+3. Configurar en facturación:  
+3.1 Configurar los impuestos por defecto en IVA  
+3.2 Habilitar multidivisas  
+3.3 Habilitar las Unidades de Medida  
+3.4 Seleccionar la cuenta por defecto para asignar al momento de cargar un XML de factura de proveedor manualmente e indicar si quiere cargar las líneas de la factura o no.  
+3.5 Configurar los plazo de pago indicándole a cada uno la condición de venta  
+3.6 Configuramos las cuentas a cada impuesto de acuerdo a la reglamentación del IVA.  
+ 
+4. Configurar los diarios y secuencias  
+4.1 Diario de ventas  
+    * Configurar en la pestaña de "Facturación electrónica" cada secuencia requerida.  
 
 5. Crear clientes
 5.1 Configurar "Plazos de pago" y "métodos de pago"
+5.2 Crear "Cliente de Contado" (TE)
 
 6. Crear productos
 6.1 Indicar el tipo de producto correcto
