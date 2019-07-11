@@ -8,29 +8,36 @@ Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funciona
 2. Configurar el servidor de envío de correo.
 
 3. Configurar en facturación:
-3.1 Habilitar multidivisas
-3.2 Habilitar las Unidades de Medida
-3.3 Seleccionar la cuenta por defecto para asignar al momento de cargar un XML de factura de proveedor manualmente e indicar si quiere cargar las líneas de la factura o no.
+3.1 Configurar los impuestos por defecto en IVA
+3.2 Habilitar multidivisas
+3.3 Habilitar las Unidades de Medida
+3.4 Seleccionar la cuenta por defecto para asignar al momento de cargar un XML de factura de proveedor manualmente e indicar si quiere cargar las líneas de la factura o no.
+3.5 Configurar los plazo de pago indicándole a cada uno la condición de venta
+3.6 Configuramos las cuentas a cada impuesto de acuerdo a la reglamentación del IVA.
 
-3. Configurar los diarios y secuencias
-3.1 Diario de ventas
-    * Configurar la secuencia de facturación con un consecutivo de 10 digitos sin prefijo ni sufijo
-    * Habilitar la secuencia para Notas Crédito y configurarla de la misma forma
-    * Habilitar la secuencia para Facturas de Exportación si las necesita y configurar la secuencia de la misma forma
-3.2 Diario de compras
+4. Configurar los diarios y secuencias
+4.1 Diario de ventas
+    * Configurar en la pestaña de "Facturación electrónica" cada secuencia requerida.
+
+4.2 Diario de compras
     * Habilitar y configurar la secuencia de facturas de compras (utilizada para los de régimen simplificado)
 
-4. Revisar que los impuestos son los que necesita y le funcionan para su operación.
+5. Crear clientes
+5.1 Configurar "Plazos de pago" y "métodos de pago"
 
-5. Revisar si la plantilla de la factura le funciona y personalizarla si es necesario
+6. Crear productos
+6.1 Indicar el tipo de producto correcto
+6.2 Indicar la unidad de medida correcta
+6.3 Indicar el impuesto respectivo de compra y de venta (IVA)
+6.4 Indicar las cuentas contables de ingresos y gastos
 
-6. Revisar la plantilla del correo que se envía.
+7. Exoneraciones
+7.1 Indicar en el cliente que es exonerado y rellenar la información correspondiente en la pestaña de exoneración.
+7.2 Las exoneraciones se crean como un impuesto, marcando la casilla que indica que es exoneración. Eso habilita una pestaña donde se ingresan los datos respectivos de la misma.
+7.3 Manualmente: debe eliminar el impuesto en la línea del producto y poner el impuesto de exoneración
+7.4 Automáticamente: 
+7.4.1 Crear la "Posición Fiscal", asignarla al cliente.
 
-7. Habilitar las unidades de medida en la configuración de facturación.
-
-8. Crear los productos indicando su unidad de medida. 
-
-9. Registrar los proveedores
+8. Registrar los proveedores
     * Crearle las configuraciones de importación de cada proveedor.
 
-10. Registrar clientes.
