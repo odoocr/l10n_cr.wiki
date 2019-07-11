@@ -39,5 +39,5 @@ Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funciona
 7.4.1 Crear la "Posición Fiscal", asignarla al cliente.
 
 8. Registrar los proveedores
-    * Crearle las configuraciones de importación de cada proveedor.
+    Continuará....
 
