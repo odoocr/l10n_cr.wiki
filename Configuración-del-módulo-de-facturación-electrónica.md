@@ -19,9 +19,6 @@ Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funciona
 4.1 Diario de ventas
     * Configurar en la pestaña de "Facturación electrónica" cada secuencia requerida.
 
-4.2 Diario de compras
-    * Habilitar y configurar la secuencia de facturas de compras (utilizada para los de régimen simplificado)
-
 5. Crear clientes
 5.1 Configurar "Plazos de pago" y "métodos de pago"
 
