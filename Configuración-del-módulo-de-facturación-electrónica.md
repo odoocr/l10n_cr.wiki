@@ -37,5 +37,7 @@ Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funciona
 7.4.1 Crear la "Posición Fiscal", asignarla al cliente.  
 
 8. Registrar los proveedores  
-    Continuará....  
+8.1 Al momento de registrar el proveedor es importante incluir toda la información  
+8.1.3 Si es de "Régimen Simplificado" debe incluirse la actividad económica.
+
 
