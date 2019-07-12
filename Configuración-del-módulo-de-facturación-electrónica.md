@@ -40,4 +40,5 @@ Aqui se asume que ya se tiene experiencia en Odoo o al menos conoce las funciona
 8.1 Al momento de registrar el proveedor es importante incluir toda la información  
 8.1.3 Si es de "Régimen Simplificado" debe incluirse la actividad económica.
 
+Continuará...
 
