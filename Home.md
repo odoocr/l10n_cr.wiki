@@ -15,7 +15,7 @@
 
 - Ir a la carpeta de Odoo y ejecutar en una terminal:  
 	- pip3 install -r requirements.txt
-	- pip3 install suds-py3 PyPDF2 passlib werkzeug python-dateutil PyYAML psycopg2 psutil image jinja2 reportlab html2text num2words paramiko phonenumbers vatnumber Can not import xlsxwriter jsonschema xmlsig
+	- pip3 install suds-py3 PyPDF2 passlib werkzeug python-dateutil PyYAML psycopg2 psutil image jinja2 reportlab html2text num2words paramiko phonenumbers vatnumber xlsxwriter jsonschema xmlsig pyopenssl
 	- pip3 install libsass==0.12.3 
 	- modifica el odoo.conf de acuerdo a su ambiente 
 	- agregar todos los repos al addons_path: 
