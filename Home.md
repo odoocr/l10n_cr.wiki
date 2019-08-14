@@ -22,7 +22,7 @@
 	   addons_path = ./addons,./odoo/addons,../l10n_cr
 
 - Correr Odoo, ubicándose en la carpeta de Odoo:
-	- python odoo-bin --config=odoo.conf
+	- python odoo-bin -c odoo.conf
 	
 - Instala el módulo de facturación electrónica. Con esto va a instalar todas las dependencias que el módulo necesita.
 	
